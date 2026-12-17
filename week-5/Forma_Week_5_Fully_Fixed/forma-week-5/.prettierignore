@@ -1,0 +1,12 @@
+node_modules
+dist
+storybook-static
+public/mockServiceWorker.js
+package-lock.json
+
+# Generated benchmark output and immutable Week 5 media assets
+reports/*.json
+reports/lighthouse-results/*.json
+src/data/productModels.json
+media-sources.json
+public/models/basketball.gltf

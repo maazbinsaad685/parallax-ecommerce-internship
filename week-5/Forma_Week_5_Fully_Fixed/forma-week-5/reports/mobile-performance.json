@@ -1,0 +1,1554 @@
+{
+  "date": "2026-11-22T18:05:48.228Z",
+  "os": "win32 10.0.26200",
+  "cpu": "Intel(R) Core(TM) i7-10850H CPU @ 2.70GHz",
+  "node": "v24.15.0",
+  "environment": "Headless desktop Chromium with mobile viewport and touch emulation",
+  "physicalDeviceResults": [],
+  "heaviestByBytes": [
+    140,
+    43,
+    45
+  ],
+  "scenarios": [
+    {
+      "width": 375,
+      "height": 812,
+      "productId": 78,
+      "product": "Apple MacBook Pro 14 Inch Space Grey",
+      "phases": {
+        "navigation": {
+          "cls": 0,
+          "shifts": [],
+          "heapBytes": 3246443
+        },
+        "imageLoaded": {
+          "cls": 0,
+          "shifts": [],
+          "heapBytes": 4774175
+        },
+        "galleryInteraction": {
+          "cls": 0,
+          "shifts": [],
+          "heapBytes": 5338249
+        },
+        "viewerLoaded": {
+          "cls": 0,
+          "shifts": [
+            {
+              "startTime": 10948.199999988079,
+              "value": 0.01890752020189764,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 11258.79999999702,
+              "value": 0.024369692704668072,
+              "hadRecentInput": true
+            }
+          ],
+          "heapBytes": 11210488
+        },
+        "viewerDisposed": {
+          "cls": 0,
+          "shifts": [
+            {
+              "startTime": 10948.199999988079,
+              "value": 0.01890752020189764,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 11258.79999999702,
+              "value": 0.024369692704668072,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 32041.79999999702,
+              "value": 0.0022065729978079226,
+              "hadRecentInput": true
+            }
+          ],
+          "heapBytes": 9852013
+        },
+        "afterSeveralProducts": {
+          "cls": 0,
+          "shifts": [
+            {
+              "startTime": 10948.199999988079,
+              "value": 0.01890752020189764,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 11258.79999999702,
+              "value": 0.024369692704668072,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 32041.79999999702,
+              "value": 0.0022065729978079226,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 32136.19999998808,
+              "value": 0.1519625472439273,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 32465.79999999702,
+              "value": 0.8325123152709359,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 33544.59999999404,
+              "value": 1,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 34382.09999999404,
+              "value": 0.007126145583084602,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 34788.59999999404,
+              "value": 1,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 35175.89999999106,
+              "value": 0.006558858501783591,
+              "hadRecentInput": true
+            }
+          ],
+          "heapBytes": 13473539
+        },
+        "returnedToCatalog": {
+          "cls": 0,
+          "shifts": [
+            {
+              "startTime": 10948.199999988079,
+              "value": 0.01890752020189764,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 11258.79999999702,
+              "value": 0.024369692704668072,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 32041.79999999702,
+              "value": 0.0022065729978079226,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 32136.19999998808,
+              "value": 0.1519625472439273,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 32465.79999999702,
+              "value": 0.8325123152709359,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 33544.59999999404,
+              "value": 1,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 34382.09999999404,
+              "value": 0.007126145583084602,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 34788.59999999404,
+              "value": 1,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 35175.89999999106,
+              "value": 0.006558858501783591,
+              "hadRecentInput": true
+            }
+          ],
+          "heapBytes": 15270131
+        }
+      },
+      "status": "pass",
+      "gallery": {
+        "frames": 602,
+        "elapsedMs": 10003,
+        "averageFps": 60.08197540737779,
+        "minimumFps": 57.47126436781429,
+        "p95FrameMs": 17,
+        "frameTimeStdDevMs": 0.20256398417543955,
+        "intervalsAbove25ms": 0
+      },
+      "firstViewerFrameMs": 529.2999999970198,
+      "rotation": {
+        "frames": 601,
+        "elapsedMs": 9986.59999999404,
+        "averageFps": 60.08050788059581,
+        "minimumFps": 57.471264348129,
+        "p95FrameMs": 17.099999994039536,
+        "frameTimeStdDevMs": 0.2806561756925038,
+        "intervalsAbove25ms": 0
+      },
+      "zoom": {
+        "frames": 602,
+        "elapsedMs": 10002.5,
+        "averageFps": 60.08497875531117,
+        "minimumFps": 57.142857142857146,
+        "p95FrameMs": 17,
+        "frameTimeStdDevMs": 0.2501042830653603,
+        "intervalsAbove25ms": 0
+      }
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "productId": 140,
+      "product": "Basketball",
+      "phases": {
+        "navigation": {
+          "cls": 0,
+          "shifts": [],
+          "heapBytes": 3236252
+        },
+        "imageLoaded": {
+          "cls": 0,
+          "shifts": [
+            {
+              "startTime": 555.3999999910593,
+              "value": 0.0020309155766944113,
+              "hadRecentInput": true
+            }
+          ],
+          "heapBytes": 4931672
+        },
+        "galleryInteraction": {
+          "cls": 0,
+          "shifts": [
+            {
+              "startTime": 555.3999999910593,
+              "value": 0.0020309155766944113,
+              "hadRecentInput": true
+            }
+          ],
+          "heapBytes": 4886153
+        },
+        "viewerLoaded": {
+          "cls": 0,
+          "shifts": [
+            {
+              "startTime": 555.3999999910593,
+              "value": 0.0020309155766944113,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 11103.199999988079,
+              "value": 0.023879904875148635,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 11405.59999999404,
+              "value": 0.024298850574712642,
+              "hadRecentInput": true
+            }
+          ],
+          "heapBytes": 12539851
+        },
+        "viewerDisposed": {
+          "cls": 0,
+          "shifts": [
+            {
+              "startTime": 555.3999999910593,
+              "value": 0.0020309155766944113,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 11103.199999988079,
+              "value": 0.023879904875148635,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 11405.59999999404,
+              "value": 0.024298850574712642,
+              "hadRecentInput": true
+            }
+          ],
+          "heapBytes": 9589204
+        },
+        "afterSeveralProducts": {
+          "cls": 0,
+          "shifts": [
+            {
+              "startTime": 555.3999999910593,
+              "value": 0.0020309155766944113,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 11103.199999988079,
+              "value": 0.023879904875148635,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 11405.59999999404,
+              "value": 0.024298850574712642,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 32109.5,
+              "value": 0.13470391593765926,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 32439.39999999106,
+              "value": 0.8325123152709359,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 33502.69999998808,
+              "value": 1,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 34306.59999999404,
+              "value": 0.007126145583084602,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 34715.69999998808,
+              "value": 1,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 35570.69999998808,
+              "value": 0.007126145583084602,
+              "hadRecentInput": true
+            }
+          ],
+          "heapBytes": 12349420
+        },
+        "returnedToCatalog": {
+          "cls": 0,
+          "shifts": [
+            {
+              "startTime": 555.3999999910593,
+              "value": 0.0020309155766944113,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 11103.199999988079,
+              "value": 0.023879904875148635,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 11405.59999999404,
+              "value": 0.024298850574712642,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 32109.5,
+              "value": 0.13470391593765926,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 32439.39999999106,
+              "value": 0.8325123152709359,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 33502.69999998808,
+              "value": 1,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 34306.59999999404,
+              "value": 0.007126145583084602,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 34715.69999998808,
+              "value": 1,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 35570.69999998808,
+              "value": 0.007126145583084602,
+              "hadRecentInput": true
+            }
+          ],
+          "heapBytes": 14185648
+        }
+      },
+      "status": "pass",
+      "gallery": {
+        "frames": 603,
+        "elapsedMs": 10019,
+        "averageFps": 60.08583690987125,
+        "minimumFps": 58.479532163741446,
+        "p95FrameMs": 16.799999999999955,
+        "frameTimeStdDevMs": 0.09622687161636018,
+        "intervalsAbove25ms": 0
+      },
+      "firstViewerFrameMs": 473.5,
+      "rotation": {
+        "frames": 602,
+        "elapsedMs": 10002.40000000596,
+        "averageFps": 60.08557946089356,
+        "minimumFps": 57.142857142857146,
+        "p95FrameMs": 16.80000001192093,
+        "frameTimeStdDevMs": 0.14031368376040124,
+        "intervalsAbove25ms": 0
+      },
+      "zoom": {
+        "frames": 601,
+        "elapsedMs": 9985.79999999702,
+        "averageFps": 60.08532115605951,
+        "minimumFps": 58.4795321331668,
+        "p95FrameMs": 16.799999997019768,
+        "frameTimeStdDevMs": 0.11277263255411801,
+        "intervalsAbove25ms": 0
+      }
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "productId": 43,
+      "product": "Decoration Swing",
+      "phases": {
+        "navigation": {
+          "cls": 0,
+          "shifts": [],
+          "heapBytes": 3236051
+        },
+        "imageLoaded": {
+          "cls": 0,
+          "shifts": [],
+          "heapBytes": 4746123
+        },
+        "galleryInteraction": {
+          "cls": 0,
+          "shifts": [],
+          "heapBytes": 5318141
+        },
+        "viewerLoaded": {
+          "cls": 0,
+          "shifts": [
+            {
+              "startTime": 11224.40000000596,
+              "value": 0.01890752020189764,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 11539.70000000298,
+              "value": 0.024369692704668072,
+              "hadRecentInput": true
+            }
+          ],
+          "heapBytes": 11756091
+        },
+        "viewerDisposed": {
+          "cls": 0,
+          "shifts": [
+            {
+              "startTime": 11224.40000000596,
+              "value": 0.01890752020189764,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 11539.70000000298,
+              "value": 0.024369692704668072,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 32235.60000000894,
+              "value": 0.0022065729978079226,
+              "hadRecentInput": true
+            }
+          ],
+          "heapBytes": 9771701
+        },
+        "afterSeveralProducts": {
+          "cls": 0,
+          "shifts": [
+            {
+              "startTime": 11224.40000000596,
+              "value": 0.01890752020189764,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 11539.70000000298,
+              "value": 0.024369692704668072,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 32235.60000000894,
+              "value": 0.0022065729978079226,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 32333.10000000894,
+              "value": 0.12530423231272295,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 32701.90000000596,
+              "value": 0.8325123152709359,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 33795.79999999702,
+              "value": 1,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 34690.20000000298,
+              "value": 0.007126145583084602,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 35084.90000000596,
+              "value": 1,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 35969.20000000298,
+              "value": 0.007126145583084602,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 36248.70000000298,
+              "value": 1,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 36643,
+              "value": 0.006558858501783591,
+              "hadRecentInput": true
+            }
+          ],
+          "heapBytes": 14027366
+        },
+        "returnedToCatalog": {
+          "cls": 0,
+          "shifts": [
+            {
+              "startTime": 11224.40000000596,
+              "value": 0.01890752020189764,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 11539.70000000298,
+              "value": 0.024369692704668072,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 32235.60000000894,
+              "value": 0.0022065729978079226,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 32333.10000000894,
+              "value": 0.12530423231272295,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 32701.90000000596,
+              "value": 0.8325123152709359,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 33795.79999999702,
+              "value": 1,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 34690.20000000298,
+              "value": 0.007126145583084602,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 35084.90000000596,
+              "value": 1,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 35969.20000000298,
+              "value": 0.007126145583084602,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 36248.70000000298,
+              "value": 1,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 36643,
+              "value": 0.006558858501783591,
+              "hadRecentInput": true
+            }
+          ],
+          "heapBytes": 15634894
+        }
+      },
+      "status": "pass",
+      "gallery": {
+        "frames": 602,
+        "elapsedMs": 10002.9,
+        "averageFps": 60.082576052944646,
+        "minimumFps": 57.47126436781729,
+        "p95FrameMs": 17,
+        "frameTimeStdDevMs": 0.22019164809924568,
+        "intervalsAbove25ms": 0
+      },
+      "firstViewerFrameMs": 490.20000000298023,
+      "rotation": {
+        "frames": 601,
+        "elapsedMs": 9985.59999999404,
+        "averageFps": 60.08652459545326,
+        "minimumFps": 57.471264348129,
+        "p95FrameMs": 17.099999994039536,
+        "frameTimeStdDevMs": 0.2535341306185755,
+        "intervalsAbove25ms": 0
+      },
+      "zoom": {
+        "frames": 601,
+        "elapsedMs": 9986.29999999702,
+        "averageFps": 60.08231276851077,
+        "minimumFps": 57.80346816826179,
+        "p95FrameMs": 17,
+        "frameTimeStdDevMs": 0.22853585894941258,
+        "intervalsAbove25ms": 0
+      }
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "productId": 45,
+      "product": "House Showpiece Plant",
+      "phases": {
+        "navigation": {
+          "cls": 0,
+          "shifts": [],
+          "heapBytes": 3164076
+        },
+        "imageLoaded": {
+          "cls": 0,
+          "shifts": [],
+          "heapBytes": 4927728
+        },
+        "galleryInteraction": {
+          "cls": 0,
+          "shifts": [],
+          "heapBytes": 5308912
+        },
+        "viewerLoaded": {
+          "cls": 0,
+          "shifts": [
+            {
+              "startTime": 11263,
+              "value": 0.018852556480380502,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 11583.70000000298,
+              "value": 0.024298850574712642,
+              "hadRecentInput": true
+            }
+          ],
+          "heapBytes": 10075289
+        },
+        "viewerDisposed": {
+          "cls": 0,
+          "shifts": [
+            {
+              "startTime": 11263,
+              "value": 0.018852556480380502,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 11583.70000000298,
+              "value": 0.024298850574712642,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 32288.20000000298,
+              "value": 0.002200158541418946,
+              "hadRecentInput": true
+            }
+          ],
+          "heapBytes": 10012590
+        },
+        "afterSeveralProducts": {
+          "cls": 0,
+          "shifts": [
+            {
+              "startTime": 11263,
+              "value": 0.018852556480380502,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 11583.70000000298,
+              "value": 0.024298850574712642,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 32288.20000000298,
+              "value": 0.002200158541418946,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 32396.5,
+              "value": 0.1301175391753015,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 32749.90000000596,
+              "value": 0.8325123152709359,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 33827.40000000596,
+              "value": 1,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 34710.60000000894,
+              "value": 0.007126145583084602,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 35121.70000000298,
+              "value": 1,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 35981.90000000596,
+              "value": 0.007126145583084602,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 36268.70000000298,
+              "value": 1,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 36667,
+              "value": 0.006558858501783591,
+              "hadRecentInput": true
+            }
+          ],
+          "heapBytes": 14715900
+        },
+        "returnedToCatalog": {
+          "cls": 0,
+          "shifts": [
+            {
+              "startTime": 11263,
+              "value": 0.018852556480380502,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 11583.70000000298,
+              "value": 0.024298850574712642,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 32288.20000000298,
+              "value": 0.002200158541418946,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 32396.5,
+              "value": 0.1301175391753015,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 32749.90000000596,
+              "value": 0.8325123152709359,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 33827.40000000596,
+              "value": 1,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 34710.60000000894,
+              "value": 0.007126145583084602,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 35121.70000000298,
+              "value": 1,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 35981.90000000596,
+              "value": 0.007126145583084602,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 36268.70000000298,
+              "value": 1,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 36667,
+              "value": 0.006558858501783591,
+              "hadRecentInput": true
+            }
+          ],
+          "heapBytes": 16353308
+        }
+      },
+      "status": "pass",
+      "gallery": {
+        "frames": 602,
+        "elapsedMs": 10002.5,
+        "averageFps": 60.08497875531117,
+        "minimumFps": 57.80346820809188,
+        "p95FrameMs": 17,
+        "frameTimeStdDevMs": 0.20409225832166067,
+        "intervalsAbove25ms": 0
+      },
+      "firstViewerFrameMs": 512.5999999940395,
+      "rotation": {
+        "frames": 602,
+        "elapsedMs": 10001.60000000894,
+        "averageFps": 60.09038553826015,
+        "minimumFps": 57.142857142857146,
+        "p95FrameMs": 17.099999994039536,
+        "frameTimeStdDevMs": 0.2674837036389837,
+        "intervalsAbove25ms": 0
+      },
+      "zoom": {
+        "frames": 601,
+        "elapsedMs": 9986.60000000894,
+        "averageFps": 60.08050788050616,
+        "minimumFps": 57.803468218050156,
+        "p95FrameMs": 17,
+        "frameTimeStdDevMs": 0.20912808437044111,
+        "intervalsAbove25ms": 0
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "productId": 154,
+      "product": "Black Sun Glasses",
+      "phases": {
+        "navigation": {
+          "cls": 0,
+          "shifts": [],
+          "heapBytes": 3236192
+        },
+        "imageLoaded": {
+          "cls": 0,
+          "shifts": [],
+          "heapBytes": 4746125
+        },
+        "galleryInteraction": {
+          "cls": 0,
+          "shifts": [],
+          "heapBytes": 5318850
+        },
+        "viewerLoaded": {
+          "cls": 0,
+          "shifts": [
+            {
+              "startTime": 11405.59999999404,
+              "value": 0.019538748352117326,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 11723.29999999702,
+              "value": 0.02518327565384011,
+              "hadRecentInput": true
+            }
+          ],
+          "heapBytes": 10990218
+        },
+        "viewerDisposed": {
+          "cls": 0,
+          "shifts": [
+            {
+              "startTime": 11405.59999999404,
+              "value": 0.019538748352117326,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 11723.29999999702,
+              "value": 0.02518327565384011,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 32480.09999999404,
+              "value": 0.0026206733900855776,
+              "hadRecentInput": true
+            }
+          ],
+          "heapBytes": 9761742
+        },
+        "afterSeveralProducts": {
+          "cls": 0,
+          "shifts": [
+            {
+              "startTime": 11405.59999999404,
+              "value": 0.019538748352117326,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 11723.29999999702,
+              "value": 0.02518327565384011,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 32480.09999999404,
+              "value": 0.0026206733900855776,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 32560.89999999106,
+              "value": 0.11495724980907886,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 32908.89999999106,
+              "value": 0.8388625592417062,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 33997.20000000298,
+              "value": 1,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 34887.09999999404,
+              "value": 0.007190052634337354,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 35315.79999999702,
+              "value": 1,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 35692.70000000298,
+              "value": 0.006618484276218828,
+              "hadRecentInput": true
+            }
+          ],
+          "heapBytes": 11925961
+        },
+        "returnedToCatalog": {
+          "cls": 0,
+          "shifts": [
+            {
+              "startTime": 11405.59999999404,
+              "value": 0.019538748352117326,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 11723.29999999702,
+              "value": 0.02518327565384011,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 32480.09999999404,
+              "value": 0.0026206733900855776,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 32560.89999999106,
+              "value": 0.11495724980907886,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 32908.89999999106,
+              "value": 0.8388625592417062,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 33997.20000000298,
+              "value": 1,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 34887.09999999404,
+              "value": 0.007190052634337354,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 35315.79999999702,
+              "value": 1,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 35692.70000000298,
+              "value": 0.006618484276218828,
+              "hadRecentInput": true
+            }
+          ],
+          "heapBytes": 13758730
+        }
+      },
+      "status": "pass",
+      "gallery": {
+        "frames": 602,
+        "elapsedMs": 10002.8,
+        "averageFps": 60.08317671052106,
+        "minimumFps": 57.47126436781429,
+        "p95FrameMs": 17,
+        "frameTimeStdDevMs": 0.2356632476372371,
+        "intervalsAbove25ms": 0
+      },
+      "firstViewerFrameMs": 550.7999999970198,
+      "rotation": {
+        "frames": 601,
+        "elapsedMs": 9985.90000000596,
+        "averageFps": 60.084719454394886,
+        "minimumFps": 57.142857142857146,
+        "p95FrameMs": 17,
+        "frameTimeStdDevMs": 0.2343501063760275,
+        "intervalsAbove25ms": 0
+      },
+      "zoom": {
+        "frames": 602,
+        "elapsedMs": 10001.5,
+        "averageFps": 60.09098635204719,
+        "minimumFps": 56.497175131730245,
+        "p95FrameMs": 17.099999994039536,
+        "frameTimeStdDevMs": 0.2675406241994887,
+        "intervalsAbove25ms": 0
+      }
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "productId": 140,
+      "product": "Basketball",
+      "phases": {
+        "navigation": {
+          "cls": 0,
+          "shifts": [],
+          "heapBytes": 3246552
+        },
+        "imageLoaded": {
+          "cls": 0,
+          "shifts": [
+            {
+              "startTime": 522.4000000059605,
+              "value": 0.003222289666800461,
+              "hadRecentInput": true
+            }
+          ],
+          "heapBytes": 4767296
+        },
+        "galleryInteraction": {
+          "cls": 0,
+          "shifts": [
+            {
+              "startTime": 522.4000000059605,
+              "value": 0.003222289666800461,
+              "hadRecentInput": true
+            }
+          ],
+          "heapBytes": 4906697
+        },
+        "viewerLoaded": {
+          "cls": 0,
+          "shifts": [
+            {
+              "startTime": 522.4000000059605,
+              "value": 0.003222289666800461,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 10791.10000000894,
+              "value": 0.026238644429660896,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 11102.40000000596,
+              "value": 0.026698971524918107,
+              "hadRecentInput": true
+            }
+          ],
+          "heapBytes": 12677560
+        },
+        "viewerDisposed": {
+          "cls": 0,
+          "shifts": [
+            {
+              "startTime": 522.4000000059605,
+              "value": 0.003222289666800461,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 10791.10000000894,
+              "value": 0.026238644429660896,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 11102.40000000596,
+              "value": 0.026698971524918107,
+              "hadRecentInput": true
+            }
+          ],
+          "heapBytes": 10150085
+        },
+        "afterSeveralProducts": {
+          "cls": 0,
+          "shifts": [
+            {
+              "startTime": 522.4000000059605,
+              "value": 0.003222289666800461,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 10791.10000000894,
+              "value": 0.026238644429660896,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 11102.40000000596,
+              "value": 0.026698971524918107,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 31993.90000000596,
+              "value": 0.09525939157794397,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 32358.40000000596,
+              "value": 0.8540772532188842,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 33439.70000000298,
+              "value": 1,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 34336.10000000894,
+              "value": 0.007276914206355564,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 34745.70000000298,
+              "value": 1,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 35631.90000000596,
+              "value": 0.007276914206355564,
+              "hadRecentInput": true
+            }
+          ],
+          "heapBytes": 13618458
+        },
+        "returnedToCatalog": {
+          "cls": 0,
+          "shifts": [
+            {
+              "startTime": 522.4000000059605,
+              "value": 0.003222289666800461,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 10791.10000000894,
+              "value": 0.026238644429660896,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 11102.40000000596,
+              "value": 0.026698971524918107,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 31993.90000000596,
+              "value": 0.09525939157794397,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 32358.40000000596,
+              "value": 0.8540772532188842,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 33439.70000000298,
+              "value": 1,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 34336.10000000894,
+              "value": 0.007276914206355564,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 34745.70000000298,
+              "value": 1,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 35631.90000000596,
+              "value": 0.007276914206355564,
+              "hadRecentInput": true
+            }
+          ],
+          "heapBytes": 15425542
+        }
+      },
+      "status": "pass",
+      "gallery": {
+        "frames": 602,
+        "elapsedMs": 10002.400000000001,
+        "averageFps": 60.08557946092937,
+        "minimumFps": 58.13953488371847,
+        "p95FrameMs": 17,
+        "frameTimeStdDevMs": 0.1967812789694125,
+        "intervalsAbove25ms": 0
+      },
+      "firstViewerFrameMs": 517.3999999910593,
+      "rotation": {
+        "frames": 602,
+        "elapsedMs": 10001.90000000596,
+        "averageFps": 60.08858316916204,
+        "minimumFps": 57.471264348129,
+        "p95FrameMs": 17.099999994039536,
+        "frameTimeStdDevMs": 0.2696671964007742,
+        "intervalsAbove25ms": 0
+      },
+      "zoom": {
+        "frames": 600,
+        "elapsedMs": 9969.800000011921,
+        "averageFps": 60.08144596674795,
+        "minimumFps": 57.471264348129,
+        "p95FrameMs": 17,
+        "frameTimeStdDevMs": 0.260462093493199,
+        "intervalsAbove25ms": 0
+      }
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "productId": 11,
+      "product": "Annibale Colombo Bed",
+      "phases": {
+        "navigation": {
+          "cls": 0,
+          "shifts": [],
+          "heapBytes": 3164076
+        },
+        "imageLoaded": {
+          "cls": 0,
+          "shifts": [],
+          "heapBytes": 4826897
+        },
+        "galleryInteraction": {
+          "cls": 0,
+          "shifts": [],
+          "heapBytes": 5398020
+        },
+        "viewerLoaded": {
+          "cls": 0,
+          "shifts": [],
+          "heapBytes": 9435195
+        },
+        "viewerDisposed": {
+          "cls": 0,
+          "shifts": [],
+          "heapBytes": 9732070
+        },
+        "afterSeveralProducts": {
+          "cls": 0.010801758617162704,
+          "shifts": [
+            {
+              "startTime": 32566,
+              "value": 0.04306715726852417,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 32902,
+              "value": 0.8544921875,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 33631.40000000596,
+              "value": 0.010801758617162704,
+              "hadRecentInput": false
+            },
+            {
+              "startTime": 33968.90000000596,
+              "value": 0.025606155395507812,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 35153.29999999702,
+              "value": 0.029296875,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 35237.5,
+              "value": 1,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 36427.29999999702,
+              "value": 0.029296875,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 36494.90000000596,
+              "value": 1,
+              "hadRecentInput": true
+            }
+          ],
+          "heapBytes": 17388810
+        },
+        "returnedToCatalog": {
+          "cls": 0.010801758617162704,
+          "shifts": [
+            {
+              "startTime": 32566,
+              "value": 0.04306715726852417,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 32902,
+              "value": 0.8544921875,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 33631.40000000596,
+              "value": 0.010801758617162704,
+              "hadRecentInput": false
+            },
+            {
+              "startTime": 33968.90000000596,
+              "value": 0.025606155395507812,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 35153.29999999702,
+              "value": 0.029296875,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 35237.5,
+              "value": 1,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 36427.29999999702,
+              "value": 0.029296875,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 36494.90000000596,
+              "value": 1,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 37649.59999999404,
+              "value": 0.029296875,
+              "hadRecentInput": true
+            }
+          ],
+          "heapBytes": 18635862
+        }
+      },
+      "status": "pass",
+      "gallery": {
+        "frames": 602,
+        "elapsedMs": 10002.699999999999,
+        "averageFps": 60.08377738010738,
+        "minimumFps": 57.80346820809188,
+        "p95FrameMs": 17,
+        "frameTimeStdDevMs": 0.19347311292992003,
+        "intervalsAbove25ms": 0
+      },
+      "firstViewerFrameMs": 492.90000000596046,
+      "rotation": {
+        "frames": 601,
+        "elapsedMs": 9985.89999999106,
+        "averageFps": 60.08471945448454,
+        "minimumFps": 56.17977529030499,
+        "p95FrameMs": 17.099999994039536,
+        "frameTimeStdDevMs": 0.2784839416064693,
+        "intervalsAbove25ms": 0
+      },
+      "zoom": {
+        "frames": 602,
+        "elapsedMs": 10001.5,
+        "averageFps": 60.09098635204719,
+        "minimumFps": 52.08333332524894,
+        "p95FrameMs": 17,
+        "frameTimeStdDevMs": 0.30327762908833017,
+        "intervalsAbove25ms": 0
+      }
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "productId": 44,
+      "product": "Family Tree Photo Frame",
+      "phases": {
+        "navigation": {
+          "cls": 0,
+          "shifts": [],
+          "heapBytes": 3133668
+        },
+        "imageLoaded": {
+          "cls": 0,
+          "shifts": [],
+          "heapBytes": 4756788
+        },
+        "galleryInteraction": {
+          "cls": 0,
+          "shifts": [],
+          "heapBytes": 4909073
+        },
+        "viewerLoaded": {
+          "cls": 0,
+          "shifts": [],
+          "heapBytes": 11232813
+        },
+        "viewerDisposed": {
+          "cls": 0,
+          "shifts": [],
+          "heapBytes": 9932659
+        },
+        "afterSeveralProducts": {
+          "cls": 0.0017300829475308643,
+          "shifts": [
+            {
+              "startTime": 32450.79999999702,
+              "value": 0.03444097222222223,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 32810.20000000298,
+              "value": 0.5368838734567901,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 33548.60000000894,
+              "value": 0.0017300829475308643,
+              "hadRecentInput": false
+            },
+            {
+              "startTime": 33914.60000000894,
+              "value": 0.020439814814814813,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 35142.79999999702,
+              "value": 0.014444444444444444,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 35252.5,
+              "value": 1,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 36476.29999999702,
+              "value": 0.014444444444444444,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 36572.10000000894,
+              "value": 1,
+              "hadRecentInput": true
+            }
+          ],
+          "heapBytes": 16693216
+        },
+        "returnedToCatalog": {
+          "cls": 0.0017300829475308643,
+          "shifts": [
+            {
+              "startTime": 32450.79999999702,
+              "value": 0.03444097222222223,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 32810.20000000298,
+              "value": 0.5368838734567901,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 33548.60000000894,
+              "value": 0.0017300829475308643,
+              "hadRecentInput": false
+            },
+            {
+              "startTime": 33914.60000000894,
+              "value": 0.020439814814814813,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 35142.79999999702,
+              "value": 0.014444444444444444,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 35252.5,
+              "value": 1,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 36476.29999999702,
+              "value": 0.014444444444444444,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 36572.10000000894,
+              "value": 1,
+              "hadRecentInput": true
+            },
+            {
+              "startTime": 37745.90000000596,
+              "value": 0.014444444444444444,
+              "hadRecentInput": true
+            }
+          ],
+          "heapBytes": 18208040
+        }
+      },
+      "status": "pass",
+      "gallery": {
+        "frames": 602,
+        "elapsedMs": 10002.5,
+        "averageFps": 60.08497875531117,
+        "minimumFps": 56.49717514124279,
+        "p95FrameMs": 17,
+        "frameTimeStdDevMs": 0.21145972185438075,
+        "intervalsAbove25ms": 0
+      },
+      "firstViewerFrameMs": 476.40000000596046,
+      "rotation": {
+        "frames": 601,
+        "elapsedMs": 9985.199999988079,
+        "averageFps": 60.088931618867555,
+        "minimumFps": 57.471264348129,
+        "p95FrameMs": 17.099999994039536,
+        "frameTimeStdDevMs": 0.2695106670836173,
+        "intervalsAbove25ms": 0
+      },
+      "zoom": {
+        "frames": 602,
+        "elapsedMs": 10002.79999999702,
+        "averageFps": 60.083176710538964,
+        "minimumFps": 57.142857142857146,
+        "p95FrameMs": 17,
+        "frameTimeStdDevMs": 0.21935405392930687,
+        "intervalsAbove25ms": 0
+      }
+    }
+  ],
+  "browser": "157.0.8103.80"
+}

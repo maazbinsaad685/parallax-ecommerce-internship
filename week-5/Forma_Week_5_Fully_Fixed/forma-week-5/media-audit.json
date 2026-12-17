@@ -1,0 +1,48 @@
+{
+  "total": 60,
+  "complete": 50,
+  "missing": [
+    {
+      "id": 137,
+      "title": "American Football"
+    },
+    {
+      "id": 44,
+      "title": "Family Tree Photo Frame"
+    },
+    {
+      "id": 47,
+      "title": "Table Lamp"
+    },
+    {
+      "id": 101,
+      "title": "Apple AirPods Max Silver"
+    },
+    {
+      "id": 102,
+      "title": "Apple Airpower Wireless Charger"
+    },
+    {
+      "id": 103,
+      "title": "Apple HomePod Mini Cosmic Grey"
+    },
+    {
+      "id": 138,
+      "title": "Baseball Ball"
+    },
+    {
+      "id": 140,
+      "title": "Basketball"
+    },
+    {
+      "id": 141,
+      "title": "Basketball Rim"
+    },
+    {
+      "id": 142,
+      "title": "Cricket Ball"
+    }
+  ],
+  "invalid": [],
+  "method": "Pillow decode and decoded-pixel SHA-256"
+}

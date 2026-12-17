@@ -1,0 +1,1862 @@
+{
+  "11": {
+    "id": 11,
+    "name": "Annibale Colombo Bed",
+    "path": "/models/11.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        2.05,
+        1.48,
+        3.38
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "12": {
+    "id": 12,
+    "name": "Annibale Colombo Sofa",
+    "path": "/models/12.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        2.05,
+        1.48,
+        3.38
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "13": {
+    "id": 13,
+    "name": "Bedside Table African Cherry",
+    "path": "/models/13.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        2.05,
+        1.48,
+        3.38
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "14": {
+    "id": 14,
+    "name": "Knoll Saarinen Executive Conference Chair",
+    "path": "/models/14.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        2.05,
+        1.48,
+        3.38
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "15": {
+    "id": 15,
+    "name": "Wooden Bathroom Sink With Mirror",
+    "path": "/models/15.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        2.05,
+        1.48,
+        3.38
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "43": {
+    "id": 43,
+    "name": "Decoration Swing",
+    "path": "/models/43.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        2.05,
+        1.48,
+        3.38
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "44": {
+    "id": 44,
+    "name": "Family Tree Photo Frame",
+    "path": "/models/44.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        1.17,
+        1.03,
+        3.77
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "45": {
+    "id": 45,
+    "name": "House Showpiece Plant",
+    "path": "/models/45.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        2.05,
+        1.48,
+        3.38
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "46": {
+    "id": 46,
+    "name": "Plant Pot",
+    "path": "/models/46.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        2.05,
+        1.48,
+        3.38
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "47": {
+    "id": 47,
+    "name": "Table Lamp",
+    "path": "/models/47.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        2.05,
+        1.48,
+        3.38
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "78": {
+    "id": 78,
+    "name": "Apple MacBook Pro 14 Inch Space Grey",
+    "path": "/models/78.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        1.17,
+        1.03,
+        3.77
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "79": {
+    "id": 79,
+    "name": "Asus Zenbook Pro Dual Screen Laptop",
+    "path": "/models/79.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        1.17,
+        1.03,
+        3.77
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "80": {
+    "id": 80,
+    "name": "Huawei Matebook X Pro",
+    "path": "/models/80.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        1.17,
+        1.03,
+        3.77
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "81": {
+    "id": 81,
+    "name": "Lenovo Yoga 920",
+    "path": "/models/81.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        1.17,
+        1.03,
+        3.77
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "82": {
+    "id": 82,
+    "name": "New DELL XPS 13 9300 Laptop",
+    "path": "/models/82.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        1.17,
+        1.03,
+        3.77
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "83": {
+    "id": 83,
+    "name": "Blue & Black Check Shirt",
+    "path": "/models/83.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        1.17,
+        1.03,
+        3.77
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "84": {
+    "id": 84,
+    "name": "Gigabyte Aorus Men Tshirt",
+    "path": "/models/84.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        1.17,
+        1.03,
+        3.77
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "85": {
+    "id": 85,
+    "name": "Man Plaid Shirt",
+    "path": "/models/85.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        1.17,
+        1.03,
+        3.77
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "86": {
+    "id": 86,
+    "name": "Man Short Sleeve Shirt",
+    "path": "/models/86.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        1.17,
+        1.03,
+        3.77
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "87": {
+    "id": 87,
+    "name": "Men Check Shirt",
+    "path": "/models/87.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        1.17,
+        1.03,
+        3.77
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "88": {
+    "id": 88,
+    "name": "Nike Air Jordan 1 Red And Black",
+    "path": "/models/88.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        2.05,
+        1.48,
+        3.38
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "89": {
+    "id": 89,
+    "name": "Nike Baseball Cleats",
+    "path": "/models/89.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        2.05,
+        1.48,
+        3.38
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "90": {
+    "id": 90,
+    "name": "Puma Future Rider Trainers",
+    "path": "/models/90.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        2.05,
+        1.48,
+        3.38
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "91": {
+    "id": 91,
+    "name": "Sports Sneakers Off White & Red",
+    "path": "/models/91.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        2.05,
+        1.48,
+        3.38
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "92": {
+    "id": 92,
+    "name": "Sports Sneakers Off White Red",
+    "path": "/models/92.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        2.05,
+        1.48,
+        3.38
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "93": {
+    "id": 93,
+    "name": "Brown Leather Belt Watch",
+    "path": "/models/93.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        1.17,
+        1.03,
+        3.77
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "94": {
+    "id": 94,
+    "name": "Longines Master Collection",
+    "path": "/models/94.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        1.17,
+        1.03,
+        3.77
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "95": {
+    "id": 95,
+    "name": "Rolex Cellini Date Black Dial",
+    "path": "/models/95.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        1.17,
+        1.03,
+        3.77
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "96": {
+    "id": 96,
+    "name": "Rolex Cellini Moonphase",
+    "path": "/models/96.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        1.17,
+        1.03,
+        3.77
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "97": {
+    "id": 97,
+    "name": "Rolex Datejust",
+    "path": "/models/97.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        1.17,
+        1.03,
+        3.77
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "98": {
+    "id": 98,
+    "name": "Rolex Submariner Watch",
+    "path": "/models/98.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        1.17,
+        1.03,
+        3.77
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "99": {
+    "id": 99,
+    "name": "Amazon Echo Plus",
+    "path": "/models/99.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        2.05,
+        1.48,
+        3.38
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "100": {
+    "id": 100,
+    "name": "Apple Airpods",
+    "path": "/models/100.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        2.05,
+        1.48,
+        3.38
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "101": {
+    "id": 101,
+    "name": "Apple AirPods Max Silver",
+    "path": "/models/101.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        2.05,
+        1.48,
+        3.38
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "102": {
+    "id": 102,
+    "name": "Apple Airpower Wireless Charger",
+    "path": "/models/102.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        2.05,
+        1.48,
+        3.38
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "103": {
+    "id": 103,
+    "name": "Apple HomePod Mini Cosmic Grey",
+    "path": "/models/103.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        2.05,
+        1.48,
+        3.38
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "137": {
+    "id": 137,
+    "name": "American Football",
+    "path": "/models/137.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        2.05,
+        1.48,
+        3.38
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "138": {
+    "id": 138,
+    "name": "Baseball Ball",
+    "path": "/models/138.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        2.05,
+        1.48,
+        3.38
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "139": {
+    "id": 139,
+    "name": "Baseball Glove",
+    "path": "/models/139.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        2.05,
+        1.48,
+        3.38
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "140": {
+    "id": 140,
+    "name": "Basketball",
+    "path": "/models/basketball.gltf",
+    "format": "gltf",
+    "camera": {
+      "position": [
+        2.58,
+        1.78,
+        3.77
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-basketball.py (existing Forma asset)",
+    "license": "ISC (Forma project)"
+  },
+  "141": {
+    "id": 141,
+    "name": "Basketball Rim",
+    "path": "/models/141.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        2.05,
+        1.48,
+        3.38
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "142": {
+    "id": 142,
+    "name": "Cricket Ball",
+    "path": "/models/142.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        2.05,
+        1.48,
+        3.38
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "154": {
+    "id": 154,
+    "name": "Black Sun Glasses",
+    "path": "/models/154.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        1.17,
+        1.03,
+        3.77
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "155": {
+    "id": 155,
+    "name": "Classic Sun Glasses",
+    "path": "/models/155.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        1.17,
+        1.03,
+        3.77
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "156": {
+    "id": 156,
+    "name": "Green and Black Glasses",
+    "path": "/models/156.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        1.17,
+        1.03,
+        3.77
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "157": {
+    "id": 157,
+    "name": "Party Glasses",
+    "path": "/models/157.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        1.17,
+        1.03,
+        3.77
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "158": {
+    "id": 158,
+    "name": "Sunglasses",
+    "path": "/models/158.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        1.17,
+        1.03,
+        3.77
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "162": {
+    "id": 162,
+    "name": "Blue Frock",
+    "path": "/models/162.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        1.17,
+        1.03,
+        3.77
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "163": {
+    "id": 163,
+    "name": "Girl Summer Dress",
+    "path": "/models/163.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        1.17,
+        1.03,
+        3.77
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "164": {
+    "id": 164,
+    "name": "Gray Dress",
+    "path": "/models/164.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        1.17,
+        1.03,
+        3.77
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "165": {
+    "id": 165,
+    "name": "Short Frock",
+    "path": "/models/165.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        1.17,
+        1.03,
+        3.77
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "166": {
+    "id": 166,
+    "name": "Tartan Dress",
+    "path": "/models/166.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        1.17,
+        1.03,
+        3.77
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "172": {
+    "id": 172,
+    "name": "Blue Women's Handbag",
+    "path": "/models/172.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        2.05,
+        1.48,
+        3.38
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "173": {
+    "id": 173,
+    "name": "Heshe Women's Leather Bag",
+    "path": "/models/173.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        2.05,
+        1.48,
+        3.38
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "174": {
+    "id": 174,
+    "name": "Prada Women Bag",
+    "path": "/models/174.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        2.05,
+        1.48,
+        3.38
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "185": {
+    "id": 185,
+    "name": "Black & Brown Slipper",
+    "path": "/models/185.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        2.05,
+        1.48,
+        3.38
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "186": {
+    "id": 186,
+    "name": "Calvin Klein Heel Shoes",
+    "path": "/models/186.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        2.05,
+        1.48,
+        3.38
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "187": {
+    "id": 187,
+    "name": "Golden Shoes Woman",
+    "path": "/models/187.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        2.05,
+        1.48,
+        3.38
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "188": {
+    "id": 188,
+    "name": "Pampi Shoes",
+    "path": "/models/188.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        2.05,
+        1.48,
+        3.38
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  },
+  "189": {
+    "id": 189,
+    "name": "Red Shoes",
+    "path": "/models/189.glb",
+    "format": "glb",
+    "camera": {
+      "position": [
+        2.05,
+        1.48,
+        3.38
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    "scale": 1,
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "loading": {
+      "strategy": "on-demand",
+      "draco": false,
+      "ktx2": false
+    },
+    "source": "scripts/build-product-models.mjs (original Forma approximation)",
+    "license": "ISC (Forma project)"
+  }
+}

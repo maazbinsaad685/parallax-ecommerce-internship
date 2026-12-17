@@ -1,0 +1,86 @@
+[
+  {
+    "id": 78,
+    "browser": "157.0.8103.80",
+    "fetchTime": "2026-11-22T17:53:13.502Z",
+    "scores": {
+      "performance": 95,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 92,
+      "agentic-browsing": 50
+    },
+    "metrics": {
+      "first-contentful-paint": 768.758,
+      "largest-contentful-paint": 2064.137,
+      "total-blocking-time": 224.49999999999977,
+      "cumulative-layout-shift": 0,
+      "speed-index": 1257.0563264238813
+    },
+    "pass": false,
+    "runtimeError": null
+  },
+  {
+    "id": 154,
+    "browser": "157.0.8103.80",
+    "fetchTime": "2026-11-22T17:53:21.657Z",
+    "scores": {
+      "performance": 99,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 92,
+      "agentic-browsing": 50
+    },
+    "metrics": {
+      "first-contentful-paint": 759.7628,
+      "largest-contentful-paint": 2028.6442,
+      "total-blocking-time": 82.44069999999977,
+      "cumulative-layout-shift": 0,
+      "speed-index": 1096.7401724287274
+    },
+    "pass": true,
+    "runtimeError": null
+  },
+  {
+    "id": 140,
+    "browser": "157.0.8103.80",
+    "fetchTime": "2026-11-22T17:53:29.538Z",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 92,
+      "agentic-browsing": 50
+    },
+    "metrics": {
+      "first-contentful-paint": 759.6488999999999,
+      "largest-contentful-paint": 1817.47335,
+      "total-blocking-time": 45,
+      "cumulative-layout-shift": 0,
+      "speed-index": 936.318100008962
+    },
+    "pass": true,
+    "runtimeError": null
+  },
+  {
+    "id": 11,
+    "browser": "157.0.8103.80",
+    "fetchTime": "2026-11-22T17:53:37.154Z",
+    "scores": {
+      "performance": 98,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 92,
+      "agentic-browsing": 50
+    },
+    "metrics": {
+      "first-contentful-paint": 757.7104999999999,
+      "largest-contentful-paint": 2282.56575,
+      "total-blocking-time": 50,
+      "cumulative-layout-shift": 0,
+      "speed-index": 1085.7825881833746
+    },
+    "pass": true,
+    "runtimeError": null
+  }
+]
